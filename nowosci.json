@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "22 listopada 2026",
+  "aktualizacja": "1 grudnia 2026",
   "nowosci": [
     {
       "status": "planowane",
@@ -11,7 +11,7 @@
       "status": "planowane",
       "data": "projekt UD402 z 25 września 2026",
       "tytul": "Egzamin bez placu manewrowego i cyfrowa karta kursanta",
-      "tresc": "Projekt ustawy UD402 zapowiada egzamin kat. B bez manewrów na placu, cyfrową kartę kursanta, kamery na egzaminie wewnętrznym w ośrodkach szkolenia kierowców oraz wyższe wymagania wobec przyszłych instruktorów (wymagany staż prawa jazdy ma wzrosnąć z 2 do 3 lat). Przewidziano też dodatkowe szkolenie praktyczne, jeśli od zakończenia kursu do pierwszego egzaminu praktycznego minie 2 lata, oraz nowe Centrum Egzaminowania z Radą Konsultacyjną w miejsce dotychczasowej komisji ds. pytań. Nowa wersja z 25 września zmienia też przepisy o drogach publicznych, Prawo o ruchu drogowym i ustawę o transporcie drogowym. Konsultacje zakończyły się 13 października. To nadal projekt, a w branży trwa spór o kształt egzaminu wewnętrznego, więc treść i terminy mogą się jeszcze zmienić."
+      "tresc": "Projekt ustawy UD402 zapowiada egzamin kat. B bez manewrów na placu, cyfrową kartę kursanta, obowiązkowe nagrywanie egzaminu wewnętrznego w ośrodkach szkolenia kierowców (według harmonogramu od 1 lipca 2027) oraz wyższe wymagania wobec przyszłych instruktorów (wymagany staż prawa jazdy ma wzrosnąć z 2 do 3 lat). Przewidziano też dodatkowe szkolenie praktyczne, jeśli od zakończenia kursu do pierwszego egzaminu praktycznego minie 2 lata, oraz nowe Centrum Egzaminowania z Radą Konsultacyjną w miejsce dotychczasowej komisji ds. pytań (start planowany na 1 stycznia 2028). Nowa wersja z 25 września zmienia też przepisy o drogach publicznych, Prawo o ruchu drogowym i ustawę o transporcie drogowym. Konsultacje zakończyły się 13 października. To nadal projekt, a w branży trwa spór o kształt egzaminu wewnętrznego, więc treść i terminy mogą się jeszcze zmienić."
     },
     {
       "status": "planowane",
@@ -33,6 +33,12 @@
     },
     {
       "status": "planowane",
+      "data": "projekt UD456, przyjęcie przez rząd planowane w I kw. 2027",
+      "tytul": "Kolejne zaostrzenie kar za przestępstwa drogowe",
+      "tresc": "Ministerstwo Sprawiedliwości przygotowuje nowelizację Kodeksu karnego (projekt UD456). Kilka orzeczonych zakazów prowadzenia pojazdów ma być wykonywanych kolejno, jeden po drugim, a nie równolegle, i nie będą biegły podczas odbywania kary pozbawienia wolności. Ograniczona ma zostać możliwość zawieszenia kary więzienia dla kierowców ponownie jadących pod wpływem alkoholu lub narkotyków oraz łamiących sądowe zakazy. Grzywną ma grozić przedsiębiorcy wynajmującemu pojazd osobie z zakazem, jeśli wcześniej nie sprawdził takiego zakazu. Zaostrzone mają zostać też sankcje za wybrane wykroczenia rowerzystów i użytkowników hulajnóg elektrycznych. Do Sejmu projekt trafi dopiero po przyjęciu przez rząd."
+    },
+    {
+      "status": "planowane",
       "data": "większość zmian od 1 stycznia 2027",
       "tytul": "Dzieci na rowerach przestaną być „pieszymi”",
       "tresc": "Ministerstwo Infrastruktury proponuje zniesienie przepisu, według którego dziecko do 10 lat jadące rowerem pod opieką dorosłego jest traktowane jak pieszy. Projekt obniża też minimalny wiek na kartę rowerową z 10 do 9 lat. Na razie to propozycje, które muszą przejść dalsze prace legislacyjne."
@@ -42,6 +48,12 @@
       "data": "do 20 lipca 2027",
       "tytul": "Mandaty z zagranicy: unijna dyrektywa",
       "tresc": "Dyrektywa UE 2024/3237 usprawnia wymianę informacji między państwami o wykroczeniach drogowych i ściganie ich sprawców. Kraje członkowskie mają czas do 20 lipca 2027 roku na wdrożenie jej do prawa krajowego. Mandat zza granicy będzie więc trudniej zignorować."
+    },
+    {
+      "status": "planowane",
+      "data": "od 18 stycznia 2027",
+      "tytul": "Rejestracja auta przez internet",
+      "tresc": "Od 18 stycznia 2027 r. ma ruszyć pełna cyfryzacja rejestracji pojazdów: elektroniczny wniosek i wymiana danych między urzędami. Według zapowiedzi rządu pozwoli to zarejestrować samochód bez wizyty w wydziale komunikacji."
     },
     {
       "status": "obowiazuje",
