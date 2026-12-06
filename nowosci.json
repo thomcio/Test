@@ -1,17 +1,17 @@
 {
-  "aktualizacja": "1 grudnia 2026",
+  "aktualizacja": "6 grudnia 2026",
   "nowosci": [
     {
       "status": "planowane",
       "data": "od 1 stycznia 2027 (termin niepewny)",
       "tytul": "Reforma egzaminu na prawo jazdy",
-      "tresc": "Resort infrastruktury zapowiada uproszczenie egzaminów. Baza pytań teoretycznych ma spaść z ok. 3,5 tys. do ok. 1,5 tys. (według omówień projektu nowa baza ma obowiązywać dopiero od 1 stycznia 2028), a z egzaminu praktycznego na kat. B i B1 ma zniknąć plac manewrowy (nauka na placu nadal będzie możliwa). Wynik testu teoretycznego ma tracić ważność po ograniczonym czasie: w pierwszej wersji projektu było to 24 miesiące, a według Prawa Drogowego w najnowszej wersji 12 miesięcy. Reforma ma być wprowadzana etapami: główny pakiet od 1 stycznia 2027, kolejne od 1 lipca 2027, 1 stycznia 2028 i 1 stycznia 2029. Projekt nie został jeszcze przyjęty przez Radę Ministrów, a planowany termin jego przyjęcia był już przesuwany, więc daty mogą się opóźnić."
+      "tresc": "Resort infrastruktury zapowiada uproszczenie egzaminów. Baza pytań teoretycznych ma spaść z ok. 3,5 tys. do ok. 1,5 tys. (według omówień projektu nowa baza ma obowiązywać dopiero od 1 stycznia 2028), a z egzaminu praktycznego na kat. B i B1 ma zniknąć plac manewrowy (nauka na placu nadal będzie możliwa). Wynik testu teoretycznego ma tracić ważność po ograniczonym czasie: w pierwszej wersji projektu było to 24 miesiące, a według Prawa Drogowego w najnowszej wersji 12 miesięcy. Reforma ma być wprowadzana etapami: główny pakiet od 1 stycznia 2027, kolejne od 1 lipca 2027, 1 stycznia 2028 i 1 stycznia 2029. Projekt nie został jeszcze przyjęty przez Radę Ministrów (rząd planuje to zrobić jeszcze w 2026 roku), a jego termin był już przesuwany, więc daty mogą się opóźnić."
     },
     {
       "status": "planowane",
       "data": "projekt UD402 z 25 września 2026",
       "tytul": "Egzamin bez placu manewrowego i cyfrowa karta kursanta",
-      "tresc": "Projekt ustawy UD402 zapowiada egzamin kat. B bez manewrów na placu, cyfrową kartę kursanta, obowiązkowe nagrywanie egzaminu wewnętrznego w ośrodkach szkolenia kierowców (według harmonogramu od 1 lipca 2027) oraz wyższe wymagania wobec przyszłych instruktorów (wymagany staż prawa jazdy ma wzrosnąć z 2 do 3 lat). Przewidziano też dodatkowe szkolenie praktyczne, jeśli od zakończenia kursu do pierwszego egzaminu praktycznego minie 2 lata, oraz nowe Centrum Egzaminowania z Radą Konsultacyjną w miejsce dotychczasowej komisji ds. pytań (start planowany na 1 stycznia 2028). Nowa wersja z 25 września zmienia też przepisy o drogach publicznych, Prawo o ruchu drogowym i ustawę o transporcie drogowym. Konsultacje zakończyły się 13 października. To nadal projekt, a w branży trwa spór o kształt egzaminu wewnętrznego, więc treść i terminy mogą się jeszcze zmienić."
+      "tresc": "Projekt ustawy UD402 zapowiada egzamin kat. B bez manewrów na placu, cyfrową kartę kursanta, obowiązkowe nagrywanie egzaminu wewnętrznego w ośrodkach szkolenia kierowców (według harmonogramu od 1 lipca 2027) oraz wyższe wymagania wobec przyszłych instruktorów (wymagany staż prawa jazdy ma wzrosnąć z 2 do 3 lat). Przewidziano też dodatkowe szkolenie praktyczne, jeśli od zakończenia kursu do pierwszego egzaminu praktycznego minie 2 lata, oraz nowe Centrum Egzaminowania z Radą Konsultacyjną w miejsce dotychczasowej komisji ds. pytań (start planowany na 1 stycznia 2028). Nowa wersja z 25 września zmienia też przepisy o drogach publicznych, Prawo o ruchu drogowym i ustawę o transporcie drogowym. Konsultacje zakończyły się 13 października, a kilkadziesiąt podmiotów zgłosiło w nich ponad 200 uwag. Rząd planuje przyjąć projekt jeszcze w 2026 roku, po czym trafi on do Sejmu. To nadal projekt, a w branży trwa spór o kształt egzaminu wewnętrznego, więc treść i terminy mogą się jeszcze zmienić."
     },
     {
       "status": "planowane",
@@ -54,6 +54,18 @@
       "data": "od 18 stycznia 2027",
       "tytul": "Rejestracja auta przez internet",
       "tresc": "Od 18 stycznia 2027 r. ma ruszyć pełna cyfryzacja rejestracji pojazdów: elektroniczny wniosek i wymiana danych między urzędami. Według zapowiedzi rządu pozwoli to zarejestrować samochód bez wizyty w wydziale komunikacji."
+    },
+    {
+      "status": "planowane",
+      "data": "uchwalone przez Sejm 3 grudnia 2026",
+      "tytul": "Elektroniczne świadectwo zgodności przy rejestracji nowego auta",
+      "tresc": "Sejm uchwalił nowelizację Prawa o ruchu drogowym i ustawy o systemach homologacji pojazdów (263 głosy za, 153 przeciw). Producenci będą mogli wystawiać świadectwa zgodności (CoC) elektronicznie, a dane trafią prosto do Centralnej Ewidencji Pojazdów. Dzięki temu urzędnik sam pobierze potrzebne dokumenty z systemu, a właściciel nowego auta nie będzie musiał ich dostarczać. Ustawa trafi teraz do Senatu i prezydenta. Większość przepisów ma wejść w życie 14 dni po ogłoszeniu, a część rozwiązań po 8 lub 12 miesiącach."
+    },
+    {
+      "status": "planowane",
+      "data": "od 1 stycznia 2027",
+      "tytul": "Wyższe kary za brak OC",
+      "tresc": "Od 1 stycznia 2027 r., wraz ze wzrostem płacy minimalnej do 4950 zł brutto, wzrosną opłaty za brak obowiązkowego ubezpieczenia OC. Dla samochodu osobowego najwyższa stawka ma wynieść 9900 zł. Sprawdź datę wygaśnięcia polisy, zanim minie, żeby uniknąć kary."
     },
     {
       "status": "obowiazuje",
